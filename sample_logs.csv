@@ -1,0 +1,11 @@
+timestamp,event_type,source_ip,status,severity
+2026-07-01T09:00:00Z,vpn_login,10.20.1.14,failed,warning
+2026-07-01T09:01:00Z,vpn_login,10.20.1.14,failed,warning
+2026-07-01T09:02:00Z,vpn_login,10.20.1.14,failed,warning
+2026-07-01T09:05:00Z,vpn_login,10.20.1.22,success,info
+2026-07-01T09:10:00Z,dns_error,10.20.1.31,failed,warning
+2026-07-01T09:12:00Z,dns_error,10.20.1.33,failed,warning
+2026-07-01T09:16:00Z,vpn_disconnect,10.20.1.22,failed,warning
+2026-07-01T09:18:00Z,vpn_disconnect,10.20.1.22,failed,warning
+2026-07-01T09:25:00Z,firewall_block,198.51.100.17,failed,critical
+2026-07-01T09:30:00Z,dns_query,10.20.1.31,success,info
